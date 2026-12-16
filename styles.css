@@ -551,10 +551,10 @@ body {
   max-width: 560px;
 }
 
-/* Featured Listings (Luxury Ivory & Gold) */
+/* Featured Listings (Ice Blue & Royal Blue) */
 .properties-section {
-  background: radial-gradient(circle at 50% 25%, #fdfaf4 0%, #f5ede0 100%);
-  border-bottom: 1px solid #eadcc8;
+  background: radial-gradient(circle at 50% 25%, #f5f9ff 0%, #e4effe 100%);
+  border-bottom: 1px solid #d0e2fb;
 }
 
 .properties-head {
@@ -581,7 +581,7 @@ body {
 .properties-eyebrow span {
   width: 32px;
   height: 1px;
-  background: #c8a574;
+  background: #0d6efd;
 }
 
 .properties-title {
@@ -596,19 +596,19 @@ body {
 .properties-title em {
   font-style: italic;
   font-weight: 500;
-  color: #b88d4f;
+  color: #0d6efd;
 }
 
 .properties-section .project-card {
   border-radius: 16px;
   overflow: hidden;
-  border: 1px solid #eadcc8;
+  border: 1px solid #d0e2fb;
   box-shadow: 0 14px 36px rgba(15, 31, 56, 0.08);
 }
 
 .properties-section .status-badge {
   background: #0f1f38;
-  color: #f6dfa8;
+  color: #ffffff;
   border-radius: 999px;
   padding: 6px 14px;
 }
@@ -620,9 +620,9 @@ body {
 }
 
 .properties-section .bracket-btn {
-  background: linear-gradient(135deg, #f8ebd0, #e7c98f);
-  color: #0f1f38;
-  border: 1px solid #c8a574;
+  background: #0d6efd;
+  color: #ffffff;
+  border: 1px solid #0d6efd;
   border-radius: 999px;
   padding: 10px 22px;
 }
@@ -732,9 +732,9 @@ body {
 
 /* Featured New Launch */
 .featured-section {
-  background: radial-gradient(circle at 25% 50%, #fdfaf4 0%, #f5ede0 100%);
-  border-top: 1px solid #eadcc8;
-  border-bottom: 1px solid #eadcc8;
+  background: radial-gradient(circle at 25% 50%, #f5f9ff 0%, #e4effe 100%);
+  border-top: 1px solid #d0e2fb;
+  border-bottom: 1px solid #d0e2fb;
 }
 
 .featured-section .section-title {
@@ -744,12 +744,12 @@ body {
 
 .featured-section .section-title em {
   font-family: "Cormorant Garamond", Georgia, serif;
-  color: #b88d4f;
+  color: #0d6efd;
 }
 
 .featured-section .specs-grid {
-  border-top: 1px solid rgba(184, 141, 79, 0.3);
-  border-bottom: 1px solid rgba(184, 141, 79, 0.3);
+  border-top: 1px solid rgba(13, 110, 253, 0.2);
+  border-bottom: 1px solid rgba(13, 110, 253, 0.2);
 }
 
 .featured-section .spec-item dd {
@@ -757,9 +757,9 @@ body {
 }
 
 .featured-section .bracket-btn {
-  background: linear-gradient(135deg, #f8ebd0, #e7c98f);
-  color: #0f1f38;
-  border: 1px solid #c8a574;
+  background: #0d6efd;
+  color: #ffffff;
+  border: 1px solid #0d6efd;
   border-radius: 999px;
 }
 
@@ -769,7 +769,7 @@ body {
 
 .featured-section .featured-visual img {
   border-radius: 18px;
-  border: 1.5px solid #c8a574;
+  border: 1.5px solid #9ec5fe;
   box-shadow: 0 22px 48px rgba(15, 31, 56, 0.16);
 }
 
@@ -1016,7 +1016,7 @@ body {
 .latest-section {
   position: relative;
   z-index: 5;
-  background: radial-gradient(circle at 50% 20%, #fdfaf4 0%, #f5ede0 100%);
+  background: radial-gradient(circle at 50% 20%, #f5f9ff 0%, #e4effe 100%);
   border-radius: 28px 28px 0 0;
   margin-top: -28px;
   box-shadow: 0 -20px 50px rgba(0, 0, 0, 0.22);
@@ -1038,19 +1038,19 @@ body {
 
 .latest-section .section-title em {
   font-family: "Cormorant Garamond", Georgia, serif;
-  color: #b88d4f;
+  color: #0d6efd;
 }
 
 .latest-section .latest-card {
   border-radius: 16px;
   overflow: hidden;
-  border: 1px solid #eadcc8;
+  border: 1px solid #d0e2fb;
   box-shadow: 0 12px 32px rgba(15, 31, 56, 0.08);
 }
 
 .latest-section .status-badge {
   background: #0f1f38;
-  color: #f6dfa8;
+  color: #ffffff;
   border-radius: 999px;
   padding: 6px 14px;
 }
@@ -1062,9 +1062,9 @@ body {
 }
 
 .latest-section .bracket-btn {
-  background: linear-gradient(135deg, #f8ebd0, #e7c98f);
-  color: #0f1f38;
-  border: 1px solid #c8a574;
+  background: #0d6efd;
+  color: #ffffff;
+  border: 1px solid #0d6efd;
   border-radius: 999px;
   padding: 9px 18px;
 }
@@ -1167,9 +1167,9 @@ body {
 
 /* About Section */
 .about-section {
-  background: radial-gradient(circle at 30% 40%, #fdfaf4 0%, #f5ede0 100%);
-  border-top: 1px solid #eadcc8;
-  border-bottom: 1px solid #eadcc8;
+  background: radial-gradient(circle at 30% 40%, #f5f9ff 0%, #e4effe 100%);
+  border-top: 1px solid #d0e2fb;
+  border-bottom: 1px solid #d0e2fb;
   position: relative;
   z-index: 5;
   overflow: hidden;
@@ -1208,13 +1208,13 @@ body {
 .about-heading em {
   font-style: italic;
   font-weight: 500;
-  color: #b88d4f;
+  color: #0d6efd;
 }
 
 .about-gold-bar {
   width: 48px;
   height: 2px;
-  background: #c8a574;
+  background: #0d6efd;
   margin-bottom: 20px;
 }
 
@@ -1275,7 +1275,7 @@ body {
   object-fit: cover;
   display: block;
   border-radius: 18px;
-  border: 1.5px solid #c8a574;
+  border: 1.5px solid #9ec5fe;
   box-shadow: 0 22px 48px rgba(15, 31, 56, 0.16);
 }
 
@@ -1291,8 +1291,8 @@ body {
 
 /* Get In Touch Section */
 .get-in-touch-section {
-  background: var(--surface);
-  border-top: 1px solid var(--border);
+  background: radial-gradient(circle at 50% 40%, #f5f9ff 0%, #dcebff 100%);
+  border-top: 1px solid #d0e2fb;
   padding: 72px 0;
   position: relative;
   z-index: 5;
@@ -1364,15 +1364,15 @@ body {
 }
 
 .git-form input:focus {
-  outline: 1px solid var(--text);
+  outline: 1px solid #0d6efd;
 }
 
 .git-submit-btn {
   margin-top: 6px;
-  background: var(--text);
+  background: #0d6efd;
   color: #ffffff;
   border: none;
-  border-radius: 4px;
+  border-radius: 6px;
   padding: 14px 20px;
   font-family: inherit;
   font-size: 0.78rem;
@@ -1383,7 +1383,7 @@ body {
 }
 
 .git-submit-btn:hover {
-  background: #2b2b2b;
+  background: #0b5ed7;
 }
 
 @media (max-width: 900px) {
