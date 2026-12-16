@@ -50,7 +50,7 @@ document.addEventListener("DOMContentLoaded", () => {
     e.preventDefault();
     const formData = new FormData(enquiryForm);
     const name = formData.get("name");
-    formStatus.textContent = `Thank you, ${name}. Our Tore Property advisor will contact you shortly.`;
+    formStatus.textContent = `Thank you, ${name}. Our Toree Property advisor will contact you shortly.`;
     enquiryForm.reset();
     setTimeout(closeModal, 2200);
   });
