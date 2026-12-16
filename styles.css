@@ -1000,47 +1000,106 @@ body {
 
 /* About Section */
 .about-section {
-  background: var(--bg);
-  border-top: 1px solid var(--border);
+  background: radial-gradient(circle at 30% 40%, #fdfaf4 0%, #f5ede0 100%);
+  border-top: 1px solid #eadcc8;
+  border-bottom: 1px solid #eadcc8;
   position: relative;
   z-index: 5;
+  overflow: hidden;
 }
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1.05fr 0.95fr;
   gap: 56px;
   align-items: center;
 }
 
+.about-top-ornament {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  max-width: 240px;
+}
+
+.about-top-ornament span {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #c8a574, transparent);
+}
+
+.about-heading {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.2rem, 3.8vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.08;
+  color: #0f1f38;
+  margin-bottom: 16px;
+}
+
+.about-heading em {
+  font-style: italic;
+  font-weight: 500;
+  color: #b88d4f;
+}
+
+.about-gold-bar {
+  width: 48px;
+  height: 2px;
+  background: #c8a574;
+  margin-bottom: 20px;
+}
+
 .about-text {
-  color: var(--text-muted);
-  font-size: 1.02rem;
+  color: #4b5563;
+  font-size: 0.98rem;
   line-height: 1.7;
-  margin-bottom: 36px;
-  max-width: 580px;
+  margin-bottom: 32px;
+  max-width: 560px;
 }
 
 .about-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-  padding-top: 28px;
-  border-top: 1px solid var(--border);
+  gap: 16px;
+  padding-top: 24px;
+}
+
+.about-stat {
+  text-align: center;
+  padding: 0 12px;
+  border-right: 1px solid rgba(184, 141, 79, 0.28);
+}
+
+.about-stat:last-child {
+  border-right: none;
+}
+
+.about-stat-icon {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 10px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #fffdf8, #f3e4cb);
+  border: 1px solid rgba(184, 141, 79, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .about-stat-num {
   font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 2rem;
+  font-size: 1.85rem;
   font-weight: 700;
-  color: var(--text);
+  color: #0f1f38;
   line-height: 1.1;
   margin-bottom: 4px;
 }
 
 .about-stat-label {
-  font-size: 0.82rem;
-  color: var(--text-muted);
+  font-size: 0.78rem;
+  color: #6b7280;
 }
 
 .about-visual img {
@@ -1048,6 +1107,9 @@ body {
   height: 420px;
   object-fit: cover;
   display: block;
+  border-radius: 18px;
+  border: 1.5px solid #c8a574;
+  box-shadow: 0 22px 48px rgba(15, 31, 56, 0.16);
 }
 
 @media (max-width: 900px) {
