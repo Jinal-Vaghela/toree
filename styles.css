@@ -732,9 +732,45 @@ body {
 
 /* Featured New Launch */
 .featured-section {
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  background: radial-gradient(circle at 25% 50%, #fdfaf4 0%, #f5ede0 100%);
+  border-top: 1px solid #eadcc8;
+  border-bottom: 1px solid #eadcc8;
+}
+
+.featured-section .section-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  color: #0f1f38;
+}
+
+.featured-section .section-title em {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  color: #b88d4f;
+}
+
+.featured-section .specs-grid {
+  border-top: 1px solid rgba(184, 141, 79, 0.3);
+  border-bottom: 1px solid rgba(184, 141, 79, 0.3);
+}
+
+.featured-section .spec-item dd {
+  color: #0f1f38;
+}
+
+.featured-section .bracket-btn {
+  background: linear-gradient(135deg, #f8ebd0, #e7c98f);
+  color: #0f1f38;
+  border: 1px solid #c8a574;
+  border-radius: 999px;
+}
+
+.featured-section .bracket-btn .corner {
+  display: none;
+}
+
+.featured-section .featured-visual img {
+  border-radius: 18px;
+  border: 1.5px solid #c8a574;
+  box-shadow: 0 22px 48px rgba(15, 31, 56, 0.16);
 }
 
 .featured-grid {
