@@ -860,6 +860,16 @@ body {
     height: 240svh;
   }
 
+  /* Disable heavy CPU-bound SVG filters on mobile for 60fps scroll */
+  #keySvg [filter] {
+    filter: none;
+  }
+
+  #keyGroup,
+  #lockGroup {
+    will-change: transform, opacity;
+  }
+
   .key-caption {
     top: 0;
     left: 0;

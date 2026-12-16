@@ -234,8 +234,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const dt = Math.min((now - lastTime) / 16.667, 3);
         lastTime = now;
         targetP = computeTargetProgress();
-        currentP += (targetP - currentP) * (1 - Math.pow(0.88, dt));
-        render(currentP);
+        const diff = targetP - currentP;
+        if (Math.abs(diff) > 0.0005) {
+          currentP += diff * (1 - Math.pow(0.88, dt));
+          render(currentP);
+        }
 
         if (isVisible) {
           rafId = requestAnimationFrame(tick);
