@@ -712,7 +712,7 @@
     <!-- Contact / Get In Touch Section -->
     <section class="get-in-touch-section" id="contact">
       <div class="container get-in-touch-grid">
-        <div class="get-in-touch-visual">
+        <div class="get-in-touch-visual ct-photo">
           <img
             src="images/Vintage Rotary Telephone with Blue Dial.png"
             alt="Contact Toree Property"
@@ -720,7 +720,7 @@
           />
         </div>
 
-        <div class="get-in-touch-card">
+        <div class="get-in-touch-card ct-card">
           <h2 class="git-title">Get In Touch</h2>
           <p class="git-sub">We will get back to you asap!</p>
 
@@ -853,5 +853,48 @@
   </div>
 
   <script src="script.js"></script>
+  <style>
+    .ct-wait.ct-photo { opacity: 0; scale: .9; }
+    .ct-wait.ct-card  { opacity: 0; }
+    .ct-photo { transition: opacity .5s, scale .5s; }
+
+    /* Phone rings twice, with a blue pulse */
+    .ct-photo.ct-ring { animation: ct-ring 1.4s ease-in-out .3s 1, ct-glow .7s ease-in-out .3s 2; }
+    @keyframes ct-ring {
+      0%, 40%, 50%, 90%, 100% { rotate: 0deg; }
+      5%, 15%, 25%, 55%, 65%, 75% { rotate: -2.5deg; }
+      10%, 20%, 30%, 60%, 70%, 80% { rotate: 2.5deg; }
+    }
+    @keyframes ct-glow {
+      50% { filter: drop-shadow(0 0 22px rgba(13,110,253,.7)); }
+    }
+
+    /* Form swings open from the phone side */
+    .ct-card.ct-answer { animation: ct-answer .9s cubic-bezier(.2,.8,.2,1) 1.4s backwards; }
+    @keyframes ct-answer {
+      from { opacity: 0; transform: perspective(1200px) rotateY(70deg); transform-origin: left; }
+      to   { opacity: 1; transform: perspective(1200px) rotateY(0);     transform-origin: left; }
+    }
+  </style>
+
+  <script>
+  (() => {
+    const photo = document.querySelector('.ct-photo');
+    const card = document.querySelector('.ct-card');
+    if (!photo || !card || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    photo.classList.add('ct-wait');
+    card.classList.add('ct-wait');
+
+    new IntersectionObserver((entries, observer) => {
+      if (!entries[0].isIntersecting) return;
+      photo.classList.remove('ct-wait');
+      card.classList.remove('ct-wait');
+      photo.classList.add('ct-ring');
+      card.classList.add('ct-answer');
+      observer.disconnect();
+    }, { threshold: 0.35 }).observe(photo);
+  })();
+  </script>
 </body>
 </html>
