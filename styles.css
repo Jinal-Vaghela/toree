@@ -1376,3 +1376,95 @@ body {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+@media (max-width: 768px) {
+  .header-inner {
+    height: 72px;
+  }
+
+  .brand-logo {
+    height: 52px;
+  }
+
+  .hero-left-col {
+    padding: 32px 20px 24px;
+  }
+
+  .hero-top {
+    margin: 12px auto 0;
+    width: 100%;
+  }
+
+  .hero-title {
+    font-size: clamp(2.1rem, 9vw, 2.8rem);
+    margin-bottom: 24px;
+  }
+
+  .hero-cta {
+    margin-bottom: 32px;
+  }
+
+  .hero-split {
+    margin: 0 auto;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .split-right {
+    align-items: center;
+  }
+
+  .hero-showcase {
+    min-height: 420px;
+  }
+
+  .showcase-image-wrap {
+    min-height: 280px;
+  }
+
+  .showcase-clouds {
+    max-height: 150px;
+  }
+
+  .showcase-birds {
+    width: 110px;
+    top: 10%;
+  }
+
+  .section {
+    padding: 56px 0;
+  }
+
+  .about-visual img,
+  .featured-visual img {
+    height: 280px;
+  }
+
+  .get-in-touch-section {
+    padding: 48px 0;
+  }
+
+  .get-in-touch-card {
+    padding: 24px 20px;
+  }
+
+  .site-footer {
+    padding: 48px 0 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-actions .bracket-btn {
+    display: none;
+  }
+
+  .showcase-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .featured-btns {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
