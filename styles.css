@@ -1478,3 +1478,69 @@ body {
     align-items: flex-start;
   }
 }
+
+/* Floating Sticky Action Bar */
+.floating-cta-bar {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 95;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 999px;
+  background: rgba(17, 17, 17, 0.72);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.fcta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  white-space: nowrap;
+}
+
+.fcta-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.fcta-call {
+  background: #d99026;
+}
+
+.fcta-contact {
+  background: #2b2e30;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.fcta-whatsapp {
+  background: #1fb855;
+}
+
+@media (max-width: 480px) {
+  .floating-cta-bar {
+    bottom: 12px;
+    right: 50%;
+    transform: translateX(50%);
+    gap: 6px;
+    padding: 5px;
+  }
+
+  .fcta-btn {
+    padding: 9px 12px;
+    font-size: 0.75rem;
+  }
+}
