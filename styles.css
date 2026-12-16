@@ -551,6 +551,86 @@ body {
   max-width: 560px;
 }
 
+/* Featured Listings (Luxury Ivory & Gold) */
+.properties-section {
+  background: radial-gradient(circle at 50% 25%, #fdfaf4 0%, #f5ede0 100%);
+  border-bottom: 1px solid #eadcc8;
+}
+
+.properties-head {
+  text-align: center;
+}
+
+.properties-head .section-sub {
+  margin: 0 auto;
+  color: #4b5563;
+}
+
+.properties-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Albert Sans", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: #0f1f38;
+  margin-bottom: 12px;
+}
+
+.properties-eyebrow span {
+  width: 32px;
+  height: 1px;
+  background: #c8a574;
+}
+
+.properties-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  color: #0f1f38;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.properties-title em {
+  font-style: italic;
+  font-weight: 500;
+  color: #b88d4f;
+}
+
+.properties-section .project-card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #eadcc8;
+  box-shadow: 0 14px 36px rgba(15, 31, 56, 0.08);
+}
+
+.properties-section .status-badge {
+  background: #0f1f38;
+  color: #f6dfa8;
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+
+.properties-section .project-name {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.6rem;
+  color: #0f1f38;
+}
+
+.properties-section .bracket-btn {
+  background: linear-gradient(135deg, #f8ebd0, #e7c98f);
+  color: #0f1f38;
+  border: 1px solid #c8a574;
+  border-radius: 999px;
+  padding: 10px 22px;
+}
+
+.properties-section .bracket-btn .corner {
+  display: none;
+}
+
 /* Projects Grid */
 .projects-grid {
   display: grid;
