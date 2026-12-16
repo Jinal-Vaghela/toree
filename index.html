@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tore Property — Shantigram, Ahmedabad | Build Your Dreams Into Reality</title>
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <meta name="description" content="Explore Adani Realty's new & ongoing residential projects at Shantigram, Jagatpur, Gota, and SG Highway, Ahmedabad." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle vertical architectural grid lines -->
+  <div class="grid-overlay" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Tore Property Home">
+        <img src="images/logo.png" alt="Tore Property" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#latest"><span class="plus">+</span> PROPERTIES</a>
+        <a href="#featured"><span class="plus">+</span> NEW LAUNCH</a>
+        <a href="#about"><span class="plus">+</span> ABOUT</a>
+        <a href="#contact"><span class="plus">+</span> CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="bracket-btn" data-open-modal="enquiry" data-project="General Consultation">
+          <span class="corner tl"></span><span class="corner tr"></span>
+          <span class="corner bl"></span><span class="corner br"></span>
+          BOOK A CALL
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#latest">+ PROPERTIES</a>
+      <a href="#featured">+ NEW LAUNCH</a>
+      <a href="#about">+ ABOUT</a>
+      <a href="#contact">+ CONTACT</a>
+      <button class="bracket-btn" data-open-modal="enquiry" data-project="General Consultation">BOOK A CALL</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (50/50 Split on Desktop) -->
+    <section class="hero">
+      <div class="hero-left-col">
+        <div class="hero-top">
+          <p class="eyebrow"><span class="sq"></span> HELP BUYERS SEE THEIR FUTURE HOME</p>
+          <h1 class="hero-title">
+            Build <em>your dreams</em><br />
+            into reality
+          </h1>
+          <div class="hero-cta">
+            <a href="#properties" class="bracket-btn bracket-btn--lg">
+              <span class="corner tl"></span><span class="corner tr"></span>
+              <span class="corner bl"></span><span class="corner br"></span>
+              WORK WITH US
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial split -->
+        <div class="hero-split" id="about">
+          <div class="split-right">
+            <button class="play-circle" id="playTourBtn" aria-label="Watch Shantigram Township Overview">
+              <svg width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 9L1.5 16.7942L1.5 1.20577L15 9Z" fill="#111827" />
+              </svg>
+            </button>
+            <p class="editorial-copy">
+              Urban design draws together the many strands of
+              <span>place-making, environmental stewardship,</span> and
+              social equity that matter across Shantigram, Ahmedabad.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right-side architectural showcase -->
+      <div class="hero-showcase">
+        <div class="watermark-text" aria-hidden="true">Shantigram</div>
+        <img
+          src="images/Fluffy Cloud Clusters on Transparency.png"
+          alt=""
+          class="showcase-clouds"
+          aria-hidden="true"
+        />
+        <img
+          src="images/Flock of Seagulls in Flight.png"
+          alt=""
+          class="showcase-birds"
+          aria-hidden="true"
+        />
+        <div class="showcase-image-wrap" id="heroSlider">
+          <img
+            src="images/Modern Apartment Block with Landscaped Entrance.png"
+            alt="Adani Archway - Jagatpur, Ahmedabad"
+            class="showcase-slide is-active"
+            data-title="Adani Archway"
+            data-location="Jagatpur - Ahmedabad"
+            data-price="STARTING AT @1.71 CR*"
+          />
+          <img
+            src="images/Modern Apartment Building Cutout.png"
+            alt="Adani The North Park - SG Highway, Ahmedabad"
+            class="showcase-slide"
+            data-title="Adani The North Park"
+            data-location="SG Highway - Ahmedabad"
+            data-price="STARTING AT @8.4 CR*"
+          />
+          <img
+            src="images/Untitled design (58).png"
+            alt="Adani Ambrosia - Shantigram, Ahmedabad"
+            class="showcase-slide"
+            data-title="Adani Ambrosia"
+            data-location="Shantigram - Ahmedabad"
+            data-price="STARTING AT @2.45 CR*"
+          />
+        </div>
+        <div class="showcase-overlay" id="showcaseOverlay">
+          <h2 class="showcase-title" id="showcaseTitle">Adani Archway</h2>
+          <p class="showcase-location" id="showcaseLocation">&#128205; Jagatpur - Ahmedabad</p>
+          <p class="showcase-price" id="showcasePrice">STARTING AT @1.71 CR*</p>
+          <div class="showcase-actions">
+            <button class="bracket-btn" id="showcaseEnquireBtn" data-open-modal="enquiry" data-project="Adani Archway">
+              <span class="corner tl"></span><span class="corner tr"></span>
+              <span class="corner bl"></span><span class="corner br"></span>
+              ENQUIRE NOW
+            </button>
+            <a href="#properties" class="showcase-details-btn">VIEW DETAILS</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-content">
+          <p class="eyebrow"><span class="sq"></span> ABOUT TORE PROPERTY</p>
+          <h2 class="section-title">Crafted for <em>modern living</em> in Shantigram</h2>
+          <p class="about-text">
+            At Tore Property, we connect discerning homebuyers with Ahmedabad's finest residences across the 600+ acre Shantigram township along SG Highway. Designed around lush green corridors, walkable neighborhoods, and contemporary architecture, every home brings together luxury, serenity, and everyday convenience.
+          </p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <div class="about-stat-num">600+</div>
+              <div class="about-stat-label">Acres Integrated Township</div>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-num">13+</div>
+              <div class="about-stat-label">Residential Developments</div>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-num">35+</div>
+              <div class="about-stat-label">Years of Excellence</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <img src="images/Property/Luminous Courtyard Apartment Complex.png" alt="Tore Property — Shantigram, Ahmedabad" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section class="section properties-section" id="properties">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="sq"></span> TORE PROPERTY &mdash; NEW &amp; ONGOING PROJECTS</p>
+          <h2 class="section-title">Discover Our <em>Featured Listings</em></h2>
+          <p class="section-sub">A home is more than just a place to live, it's a place to create memories.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Adani Ambrosia -->
+          <article class="project-card">
+            <div class="project-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80" alt="Adani Ambrosia Shantigram" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Shantigram &mdash; Ahmedabad</div>
+              <h3 class="project-name">Adani Ambrosia</h3>
+              <div class="project-price">Starting at <strong>₹2.45 Cr*</strong></div>
+              <div class="project-actions">
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Ambrosia">
+                  <span class="corner tl"></span><span class="corner tr"></span>
+                  <span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+                <a href="#featured" class="text-link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Adani Archway -->
+          <article class="project-card">
+            <div class="project-img-wrap">
+              <span class="status-badge status-badge--pre">Pre-launching</span>
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80" alt="Adani Archway Jagatpur" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Jagatpur &mdash; Ahmedabad</div>
+              <h3 class="project-name">Adani Archway</h3>
+              <div class="project-price">Starting at <strong>₹1.71 Cr*</strong></div>
+              <div class="project-actions">
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Archway">
+                  <span class="corner tl"></span><span class="corner tr"></span>
+                  <span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+                <a href="#featured" class="text-link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Adani Amaris -->
+          <article class="project-card">
+            <div class="project-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Adani Amaris Gota" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Gota &mdash; Ahmedabad</div>
+              <h3 class="project-name">Adani Amaris</h3>
+              <div class="project-price">Starting at <strong>₹2.67 Cr*</strong></div>
+              <div class="project-actions">
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Amaris">
+                  <span class="corner tl"></span><span class="corner tr"></span>
+                  <span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+                <a href="#featured" class="text-link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Adani The North Park -->
+          <article class="project-card">
+            <div class="project-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80" alt="Adani The North Park SG Highway" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">SG Highway &mdash; Ahmedabad</div>
+              <h3 class="project-name">Adani The North Park</h3>
+              <div class="project-price">Starting at <strong>₹8.4 Cr*</strong></div>
+              <div class="project-actions">
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani The North Park">
+                  <span class="corner tl"></span><span class="corner tr"></span>
+                  <span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+                <a href="#featured" class="text-link">View Details &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured New Launch Highlight -->
+    <section class="section featured-section" id="featured">
+      <div class="container featured-grid">
+        <div class="featured-content">
+          <p class="eyebrow"><span class="sq"></span> LATEST PROPERTY</p>
+          <h2 class="section-title">New Launch <em>Shantigram</em></h2>
+          <p class="featured-location">Shantigram &mdash; AHMEDABAD</p>
+          <p class="section-sub">Unlock the door to your perfect property where dreams come home.</p>
+
+          <dl class="specs-grid">
+            <div class="spec-item">
+              <dt>Type</dt>
+              <dd>3 BHK</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Land Area</dt>
+              <dd>1.5 Acres</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Size</dt>
+              <dd>1150 - 1250 Sqft</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Total Units</dt>
+              <dd>264</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Possession</dt>
+              <dd>2028</dd>
+            </div>
+            <div class="spec-item">
+              <dt>RERA Number</dt>
+              <dd>Coming Soon</dd>
+            </div>
+          </dl>
+
+          <div class="featured-footer">
+            <div class="featured-price">Starting <strong>₹1.58 Cr</strong></div>
+            <div class="featured-btns">
+              <button class="bracket-btn bracket-btn--lg" data-open-modal="enquiry" data-project="New Launch Shantigram (3 BHK)">
+                <span class="corner tl"></span><span class="corner tr"></span>
+                <span class="corner bl"></span><span class="corner br"></span>
+                ENQUIRE NOW
+              </button>
+              <button class="text-link" data-open-modal="enquiry" data-project="Brochure Request - New Launch Shantigram">Download Brochure &darr;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-visual">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" alt="New Launch Shantigram 3 BHK Residences" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Turn the Key Scroll Animation -->
+    <section class="key-stage-section" id="turnKeySection" aria-label="Turn the key to unlock your home">
+      <div class="key-stage">
+        <div class="key-progress-bar" id="keyProgressBar" aria-hidden="true"></div>
+        <div class="key-grain" aria-hidden="true"></div>
+        <a href="#latest" class="skip-to-properties">Skip to Latest Property &darr;</a>
+
+        <div class="key-caption">
+          <span class="key-eyebrow">1 / TURN THE KEY</span>
+          <h2 class="key-heading">Unlock <em>your home.</em></h2>
+          <p class="key-sub">The key turns with your scroll. When it clicks, the lock opens onto the building.</p>
+        </div>
+
+        <svg
+          class="key-svg"
+          id="keySvg"
+          viewBox="0 0 1600 900"
+          preserveAspectRatio="xMidYMid slice"
+          role="img"
+          aria-label="Brass lock and key animation revealing Shantigram residences"
+        >
+          <defs>
+            <!-- Brass gradients -->
+            <linearGradient id="brassDiag" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f6dfa8" />
+              <stop offset="35%" stop-color="#c8a574" />
+              <stop offset="70%" stop-color="#7d5d30" />
+              <stop offset="100%" stop-color="#d9b97c" />
+            </linearGradient>
+            <linearGradient id="brassDiagRev" x1="100%" y1="100%" x2="0%" y2="0%">
+              <stop offset="0%" stop-color="#f6dfa8" />
+              <stop offset="35%" stop-color="#c8a574" />
+              <stop offset="70%" stop-color="#7d5d30" />
+              <stop offset="100%" stop-color="#d9b97c" />
+            </linearGradient>
+            <radialGradient id="faceGrad" cx="45%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#4a4350" />
+              <stop offset="55%" stop-color="#26212c" />
+              <stop offset="100%" stop-color="#121016" />
+            </radialGradient>
+            <radialGradient id="keyholeDeep" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#040306" />
+              <stop offset="75%" stop-color="#0b090e" />
+              <stop offset="100%" stop-color="#1a1620" />
+            </radialGradient>
+            <linearGradient id="shaftCyl" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#6b4f27" />
+              <stop offset="28%" stop-color="#f7e3b0" />
+              <stop offset="58%" stop-color="#b8925c" />
+              <stop offset="100%" stop-color="#4e3819" />
+            </linearGradient>
+            <radialGradient id="bowBrass" cx="38%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#f6dfa8" />
+              <stop offset="45%" stop-color="#c8a574" />
+              <stop offset="85%" stop-color="#7d5d30" />
+              <stop offset="100%" stop-color="#d9b97c" />
+            </radialGradient>
+            <radialGradient id="clickFlashGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffe3a0" stop-opacity="0.95" />
+              <stop offset="45%" stop-color="#ffe3a0" stop-opacity="0.35" />
+              <stop offset="100%" stop-color="#ffe3a0" stop-opacity="0" />
+            </radialGradient>
+
+            <!-- Brushed metal texture -->
+            <filter id="brushedMetal" x="0%" y="0%" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.015 0.7" numOctaves="2" result="noise" />
+              <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.08 0" in="noise" result="softNoise" />
+              <feComposite in="softNoise" in2="SourceGraphic" operator="in" />
+            </filter>
+
+            <!-- Lock plate drop shadow -->
+            <filter id="lockShadow" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="14" dy="22" stdDeviation="18" flood-color="#050408" flood-opacity="0.75" />
+            </filter>
+
+            <!-- Non-rotating key drop shadow -->
+            <filter id="keyShadow" x="-30%" y="-30%" width="160%" height="160%">
+              <feDropShadow dx="10" dy="16" stdDeviation="10" flood-color="#050408" flood-opacity="0.7" />
+            </filter>
+
+            <clipPath id="faceClip">
+              <circle cx="800" cy="450" r="207" />
+            </clipPath>
+
+            <!-- Circular reveal mask -->
+            <mask id="revealMask">
+              <rect x="0" y="0" width="1600" height="900" fill="black" />
+              <circle id="revealCircle" cx="800" cy="450" r="0" fill="white" />
+            </mask>
+          </defs>
+
+          <!-- Revealed building photo behind mask -->
+          <g mask="url(#revealMask)">
+            <rect x="0" y="0" width="1600" height="900" fill="#141118" />
+            <image
+              id="revealPhoto"
+              href="images/Twilight High-Rise with Glowing Balconies.png"
+              x="0"
+              y="0"
+              width="1600"
+              height="900"
+              preserveAspectRatio="none"
+            />
+            <rect x="0" y="0" width="1600" height="900" fill="rgba(14,13,17,0.22)" />
+          </g>
+
+          <!-- Click radial flash -->
+          <circle id="clickFlash" cx="800" cy="450" r="330" fill="url(#clickFlashGrad)" opacity="0" pointer-events="none" />
+
+          <!-- Lock Assembly -->
+          <g id="lockGroup" transform="translate(800,450)">
+            <g transform="translate(-800,-450)">
+              <!-- Lock plate -->
+              <circle cx="800" cy="450" r="230" fill="url(#brassDiag)" filter="url(#lockShadow)" />
+              <circle cx="800" cy="450" r="214" fill="url(#brassDiagRev)" />
+              <circle cx="800" cy="450" r="207" fill="url(#faceGrad)" />
+              <rect x="593" y="243" width="414" height="414" fill="#ffffff" filter="url(#brushedMetal)" clip-path="url(#faceClip)" />
+
+              <!-- Engraved ring -->
+              <circle cx="800" cy="450" r="150" fill="none" stroke="#0d0b10" stroke-width="2" />
+              <circle cx="800" cy="450" r="151.5" fill="none" stroke="rgba(246,223,168,0.22)" stroke-width="1" />
+
+              <!-- Four slotted screws at 45, 135, 225, 315 deg (r=178) -->
+              <g transform="translate(925.86, 575.86) rotate(28)">
+                <circle r="13" fill="url(#brassDiag)" stroke="#4a3518" stroke-width="1.5" />
+                <line x1="-8" y1="0" x2="8" y2="0" stroke="#18141c" stroke-width="2.6" stroke-linecap="round" />
+              </g>
+              <g transform="translate(674.14, 575.86) rotate(112)">
+                <circle r="13" fill="url(#brassDiag)" stroke="#4a3518" stroke-width="1.5" />
+                <line x1="-8" y1="0" x2="8" y2="0" stroke="#18141c" stroke-width="2.6" stroke-linecap="round" />
+              </g>
+              <g transform="translate(674.14, 324.14) rotate(64)">
+                <circle r="13" fill="url(#brassDiag)" stroke="#4a3518" stroke-width="1.5" />
+                <line x1="-8" y1="0" x2="8" y2="0" stroke="#18141c" stroke-width="2.6" stroke-linecap="round" />
+              </g>
+              <g transform="translate(925.86, 324.14) rotate(155)">
+                <circle r="13" fill="url(#brassDiag)" stroke="#4a3518" stroke-width="1.5" />
+                <line x1="-8" y1="0" x2="8" y2="0" stroke="#18141c" stroke-width="2.6" stroke-linecap="round" />
+              </g>
+
+              <!-- Twelve tick marks (r 166 to 190) -->
+              <g id="tickMarks"></g>
+
+              <!-- Keyhole -->
+              <g>
+                <path d="M 786,478 L 814,478 L 820,552 L 780,552 Z" fill="url(#keyholeDeep)" stroke="#c8a574" stroke-width="2.5" stroke-linejoin="round" />
+                <circle cx="800" cy="450" r="40" fill="url(#keyholeDeep)" stroke="url(#brassDiag)" stroke-width="3.5" />
+              </g>
+
+              <!-- Key wrapped in non-rotating shadow parent -->
+              <g filter="url(#keyShadow)">
+                <g id="keyGroup" transform="rotate(0, 800, 450)">
+                  <!-- Neck -->
+                  <path d="M 800,437 L 985,439 L 985,461 L 800,463 Z" fill="url(#shaftCyl)" />
+                  <line x1="808" y1="440" x2="982" y2="441.5" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" stroke-linecap="round" />
+                  <!-- Collar rings -->
+                  <rect x="852" y="435" width="7" height="30" rx="3" fill="url(#brassDiag)" stroke="#5c421e" stroke-width="1" />
+                  <rect x="955" y="436" width="8" height="28" rx="3" fill="url(#brassDiag)" stroke="#5c421e" stroke-width="1" />
+
+                  <!-- Bow -->
+                  <g transform="translate(1045, 450)">
+                    <circle cx="0" cy="-68" r="14" fill="url(#bowBrass)" stroke="#5c421e" stroke-width="1" />
+                    <circle cx="0" cy="68" r="14" fill="url(#bowBrass)" stroke="#5c421e" stroke-width="1" />
+                    <circle cx="68" cy="0" r="14" fill="url(#bowBrass)" stroke="#5c421e" stroke-width="1" />
+                    <circle cx="-68" cy="0" r="14" fill="url(#bowBrass)" stroke="#5c421e" stroke-width="1" />
+                    <circle cx="0" cy="0" r="60" fill="none" stroke="url(#bowBrass)" stroke-width="34" />
+                    <circle cx="0" cy="0" r="45" fill="none" stroke="#3b2a12" stroke-width="2" />
+                    <path d="M -42,-42 A 60,60 0 0,1 12,-58" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="3" stroke-linecap="round" />
+                  </g>
+
+                  <!-- Shaft end at keyhole centre -->
+                  <circle cx="800" cy="450" r="16" fill="url(#brassDiag)" stroke="#5c421e" stroke-width="1.5" />
+                  <circle cx="800" cy="450" r="4.5" fill="#18141c" />
+                </g>
+              </g>
+            </g>
+          </g>
+        </svg>
+
+        <div class="key-welcome" id="keyWelcome">Welcome home.</div>
+      </div>
+    </section>
+
+    <!-- Latest Property Grid -->
+    <section class="section latest-section" id="latest">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="sq"></span> ALL PROJECTS</p>
+          <h2 class="section-title">Latest <em>Property</em></h2>
+          <p class="section-sub">Unlock the door to your perfect property where dreams come home.</p>
+        </div>
+
+        <div class="latest-grid">
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="images/Property/Luxury Living Room at Sunset.png" alt="Prelaunch Shantigram" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Prelaunch Shantigram</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 4 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹3.89 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Prelaunch Shantigram">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">Ready to Move</span>
+              <img src="images/Property/Modern Apartment Complex with Landscaped Entrance.png" alt="Adani Amora" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani Amora</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 3 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹1.4 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Amora">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">Under Construction</span>
+              <img src="images/Property/Luxurious Evening Courtyard Garden.png" alt="Adani Belrosa" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani Belrosa</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 4 BHK, 5 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹5.38 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Belrosa">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="images/Property/Luxury Courtyard Residences at Twilight.png" alt="Adani Elysium Novus" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani Elysium Novus</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 2 BHK, 3 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹1.23 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Elysium Novus">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="images/Property/Luminous Courtyard Apartment Complex.png" alt="Adani Ambrosia" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani Ambrosia</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 3 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹2.45 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Ambrosia">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge status-badge--pre">Pre-launching</span>
+              <img src="images/Property/Modern Apartment Towers with Lush Gardens.png" alt="Adani Archway" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani Archway</h3>
+              <div class="latest-loc">Jagatpur &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 3 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹1.71 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Archway">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">Under Construction</span>
+              <img src="images/Property/Symmetrical Modern Apartments with Courtyard.png" alt="Adani Augusta" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani Augusta</h3>
+              <div class="latest-loc">Tragad &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 3 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹1.48 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Augusta">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="images/Property/Modern Apartment Complex with Landscaped Grounds.png" alt="Adani Amaris" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani Amaris</h3>
+              <div class="latest-loc">Gota &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 3 BHK, 4 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹2.67 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani Amaris">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="images/Property/Twilight Towers with Lush Gardens.png" alt="Shivalik Greenfield" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Shivalik Greenfield</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 3 BHK, 4 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹1.83 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Shivalik Greenfield">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">Ready to Move</span>
+              <img src="images/Property/Modern Residential Complex at Sunset.png" alt="Ikshita Paarijat" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Ikshita Paarijat</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 4 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹3.42 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Ikshita Paarijat">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="images/Property/Shilp Skyline_ Modern High-Rise Entrance.png" alt="Shilp Skyline" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Shilp Skyline</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 4 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹3.28 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Shilp Skyline">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="images/Property/Mediterranean Villa with Blooming Gardens.png" alt="Adani The North Park" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani The North Park</h3>
+              <div class="latest-loc">SG Highway &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 4 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹8.4 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani The North Park">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="latest-card">
+            <div class="latest-img-wrap">
+              <span class="status-badge">New Launch</span>
+              <img src="images/Property/Luxury Villa at Golden Hour.png" alt="Adani The West Park" loading="lazy" />
+            </div>
+            <div class="latest-body">
+              <h3 class="latest-name">Adani The West Park</h3>
+              <div class="latest-loc">Shantigram &mdash; AHMEDABAD</div>
+              <div class="latest-type">Type: 4 BHK</div>
+              <div class="latest-footer">
+                <div class="latest-price">Starting <strong>₹9.29 Cr</strong></div>
+                <button class="bracket-btn" data-open-modal="enquiry" data-project="Adani The West Park">
+                  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+                  ENQUIRE NOW
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Get In Touch Section -->
+    <section class="get-in-touch-section" id="contact">
+      <div class="container get-in-touch-grid">
+        <div class="get-in-touch-visual">
+          <img
+            src="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=900&q=80"
+            alt="Contact Tore Property"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="get-in-touch-card">
+          <h2 class="git-title">Get In Touch</h2>
+          <p class="git-sub">We will get back to you asap!</p>
+
+          <form id="contactPageForm" class="git-form">
+            <div class="git-row">
+              <label>
+                Name *
+                <input type="text" name="name" required placeholder="Enter Your Name" />
+              </label>
+              <label>
+                Phone Number *
+                <input type="tel" name="phone" required placeholder="Enter Your Number" />
+              </label>
+            </div>
+            <label>
+              Email Address *
+              <input type="email" name="email" required placeholder="Enter Your Email Address*" />
+            </label>
+            <button type="submit" class="git-submit-btn">SEND A MESSAGE</button>
+            <p class="form-status" id="contactFormStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col--brand">
+          <a href="#" class="brand" aria-label="Tore Property Home">
+            <img src="images/logo.png" alt="Tore Property" class="brand-logo" />
+          </a>
+          <p class="footer-desc">
+            Integrated township living along SG Highway, Shantigram, Ahmedabad, Gujarat. Thoughtfully planned residences crafted for modern families.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">PROJECTS</h4>
+          <ul class="footer-links">
+            <li><a href="#latest">Adani Ambrosia</a></li>
+            <li><a href="#latest">Adani Archway</a></li>
+            <li><a href="#latest">Adani Amaris</a></li>
+            <li><a href="#latest">Adani The North Park</a></li>
+            <li><a href="#featured">New Launch Shantigram</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">EXPLORE</h4>
+          <ul class="footer-links">
+            <li><a href="#properties">Featured Listings</a></li>
+            <li><a href="#turnKeySection">Unlock Your Home</a></li>
+            <li><a href="#latest">Latest Property</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">PRIVATE CONSULTATION</h4>
+          <p class="footer-desc">Schedule a site visit or request floor plans &amp; pricing.</p>
+          <button class="bracket-btn" data-open-modal="enquiry" data-project="Footer Consultation">
+            <span class="corner tl"></span><span class="corner tr"></span>
+            <span class="corner bl"></span><span class="corner br"></span>
+            BOOK A CALL
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Tore Property &mdash; Shantigram, Ahmedabad</div>
+        <div>SG Highway, Shantigram, Ahmedabad, Gujarat &bull; *Prices &amp; specifications are indicative.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Enquiry Modal -->
+  <div class="modal-backdrop" id="enquiryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      <p class="eyebrow"><span class="sq"></span> REQUEST INFORMATION</p>
+      <h3 class="modal-title" id="modalTitle">Enquire Now</h3>
+      <p class="modal-sub" id="modalProjectLabel">Project: General Consultation</p>
+
+      <form id="enquiryForm" class="enquiry-form">
+        <input type="hidden" id="projectInput" name="project" value="General Consultation" />
+        <label>
+          Full Name
+          <input type="text" name="name" required placeholder="Enter your name" />
+        </label>
+        <label>
+          Phone Number
+          <input type="tel" name="phone" required placeholder="+91 98XXX XXXXX" />
+        </label>
+        <label>
+          Email Address
+          <input type="email" name="email" required placeholder="you@example.com" />
+        </label>
+        <button type="submit" class="bracket-btn bracket-btn--lg submit-btn">
+          <span class="corner tl"></span><span class="corner tr"></span>
+          <span class="corner bl"></span><span class="corner br"></span>
+          SUBMIT ENQUIRY
+        </button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
