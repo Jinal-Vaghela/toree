@@ -461,11 +461,10 @@ body {
   left: 0;
   right: 0;
   bottom: 0;
-  top: auto;
+  top: 0;
   width: 100%;
-  height: auto;
-  max-height: 100%;
-  object-fit: contain;
+  height: 100%;
+  object-fit: cover;
   object-position: bottom center;
   display: block;
   transform: translateY(100%);
