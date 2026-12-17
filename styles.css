@@ -253,8 +253,8 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  gap: 36px;
-  padding: 48px 40px 48px 56px;
+  gap: 20px;
+  padding: 28px 40px 28px 56px;
 }
 
 .hero-top {
@@ -299,7 +299,7 @@ body {
 }
 
 .hero-cta {
-  margin-bottom: 48px;
+  margin-bottom: 16px;
 }
 
 /* Editorial split */
