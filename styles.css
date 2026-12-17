@@ -260,7 +260,7 @@ body {
 .hero-top {
   text-align: center;
   width: fit-content;
-  margin: 0 0 0 16px;
+  margin: 200px 0 0 250px;
 }
 
 .eyebrow {
@@ -309,7 +309,7 @@ body {
   text-align: left;
   width: 100%;
   max-width: 620px;
-  margin: 0 0 0 16px;
+  margin: 50px 0 0 250px;
 }
 
 .split-left {
