@@ -1872,3 +1872,24 @@ body {
     font-size: 0.75rem;
   }
 }
+@media (max-width: 768px) {
+  .floating-cta-bar {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    max-width: 380px;
+    margin: 0 auto;
+    transform: none;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 5px;
+  }
+  .fcta-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 9px 8px;
+    font-size: 0.72rem;
+  }
+}
+
