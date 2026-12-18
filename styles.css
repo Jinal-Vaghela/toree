@@ -1740,6 +1740,25 @@ body {
   .site-footer {
     padding: 48px 0 24px;
   }
+
+  .floating-cta-bar {
+    left: 50%;
+    right: auto;
+    bottom: 12px;
+    transform: translateX(-50%);
+    width: calc(100% - 24px);
+    max-width: 360px;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 5px;
+  }
+
+  .fcta-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 9px 8px;
+    font-size: 0.72rem;
+  }
 }
 
 @media (max-width: 480px) {
