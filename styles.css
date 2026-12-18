@@ -19,6 +19,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -26,8 +27,9 @@ body {
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.55;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
+  width: 100%;
 }
 
 /* Subtle vertical architectural grid lines */
@@ -1746,8 +1748,10 @@ body {
   }
 
   .showcase-actions {
-    flex-direction: column;
-    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
   }
 
   .featured-btns {
@@ -1763,6 +1767,9 @@ body {
   }
 
   .floating-cta-bar {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
     width: calc(100% - 24px);
     max-width: 360px;
     justify-content: space-between;
