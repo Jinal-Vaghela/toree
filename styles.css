@@ -1624,11 +1624,19 @@ body {
   }
 
   .hero-left-col {
-    padding: 48px 24px 32px;
+    padding: 36px 24px 24px;
   }
 
   .hero-showcase {
-    min-height: 400px;
+    position: relative;
+    inset: auto;
+    min-height: 440px;
+  }
+
+  .hero-showcase .showcase-overlay {
+    width: 100%;
+    align-self: center;
+    padding: 24px 20px 12px;
   }
 }
 
