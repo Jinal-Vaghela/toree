@@ -378,6 +378,18 @@ body {
   color: var(--text-muted);
 }
 
+.hero-marketed {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text);
+  margin-top: -8px;
+}
+
+.hero-marketed span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
 /* Full-bleed Hero Showcase */
 .hero-showcase {
   position: absolute;
