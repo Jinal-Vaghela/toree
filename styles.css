@@ -1439,7 +1439,7 @@ body {
 
 .township-map-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 28px;
 }
 
@@ -1456,7 +1456,7 @@ body {
 .township-card img,
 .township-card iframe {
   width: 100%;
-  height: 440px;
+  height: 380px;
   object-fit: cover;
   border: none;
   display: block;
