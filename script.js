@@ -10,8 +10,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const playTourBtn = document.getElementById("playTourBtn");
 
   let pendingBrochure = "";
+  let modalShownOnce = false;
 
   function openModal(projectName, brochureUrl = "") {
+    modalShownOnce = true;
     pendingBrochure = brochureUrl;
     modalProjectLabel.textContent = `Project: ${projectName}`;
     projectInput.value = projectName;
@@ -19,6 +21,13 @@ document.addEventListener("DOMContentLoaded", () => {
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
   }
+
+  // Auto-open enquiry popup after 15 seconds if not already opened
+  setTimeout(() => {
+    if (!modalShownOnce && !modal.classList.contains("open")) {
+      openModal("General Consultation");
+    }
+  }, 15000);
 
   function closeModal() {
     modal.classList.remove("open");
