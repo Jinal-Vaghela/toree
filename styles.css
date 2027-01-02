@@ -91,6 +91,18 @@ body {
   display: block;
 }
 
+.brand-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--border);
+  display: inline-block;
+}
+
+.brand-logo--toree {
+  height: 52px;
+  border-radius: 6px;
+}
+
 .brand-text {
   display: flex;
   flex-direction: column;
