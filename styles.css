@@ -854,6 +854,98 @@ body {
   display: block;
 }
 
+/* Floor Plan Section */
+.floorplan-section {
+  background: #ffffff;
+  border-top: 1px solid #d0e2fb;
+  border-bottom: 1px solid #d0e2fb;
+}
+
+.floorplan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.floorplan-card {
+  background: #f5f9ff;
+  border: 1px solid #d0e2fb;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.floorplan-card:hover {
+  transform: translateY(-4px);
+  border-color: #0d6efd;
+  box-shadow: 0 16px 36px rgba(15, 31, 56, 0.1);
+}
+
+.floorplan-preview {
+  position: relative;
+  background: #ffffff;
+  border: 1px dashed #9ec5fe;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.floorplan-preview svg {
+  width: 100%;
+  height: auto;
+  filter: blur(2px);
+  opacity: 0.7;
+  transition: filter 0.25s ease;
+}
+
+.floorplan-card:hover .floorplan-preview svg {
+  filter: blur(1px);
+}
+
+.floorplan-lock {
+  position: absolute;
+  background: #0f1f38;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 8px 16px;
+  border-radius: 999px;
+}
+
+.floorplan-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f1f38;
+  margin-bottom: 4px;
+}
+
+.floorplan-meta {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.floorplan-cta {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+@media (max-width: 900px) {
+  .floorplan-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Turn the Key Scroll Animation */
 .key-stage-section {
   position: relative;
