@@ -9,7 +9,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const mobileNav = document.getElementById("mobileNav");
   const playTourBtn = document.getElementById("playTourBtn");
 
-  function openModal(projectName) {
+  let pendingBrochure = "";
+
+  function openModal(projectName, brochureUrl = "") {
+    pendingBrochure = brochureUrl;
     modalProjectLabel.textContent = `Project: ${projectName}`;
     projectInput.value = projectName;
     formStatus.textContent = "";
@@ -25,7 +28,8 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-open-modal='enquiry']").forEach((btn) => {
     btn.addEventListener("click", () => {
       const project = btn.getAttribute("data-project") || "General Consultation";
-      openModal(project);
+      const brochure = btn.getAttribute("data-brochure") || "";
+      openModal(project, brochure);
     });
   });
 
@@ -50,7 +54,13 @@ document.addEventListener("DOMContentLoaded", () => {
     e.preventDefault();
     const formData = new FormData(enquiryForm);
     const name = formData.get("name");
-    formStatus.textContent = `Thank you, ${name}. Our Toree Property advisor will contact you shortly.`;
+    if (pendingBrochure) {
+      formStatus.textContent = `Thank you, ${name}! Opening your brochure now...`;
+      window.open(pendingBrochure, "_blank", "noopener,noreferrer");
+      pendingBrochure = "";
+    } else {
+      formStatus.textContent = `Thank you, ${name}. Our Toree Property advisor will contact you shortly.`;
+    }
     enquiryForm.reset();
     setTimeout(closeModal, 2200);
   });
