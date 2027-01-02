@@ -268,7 +268,7 @@ body {
   flex-direction: column;
   justify-content: flex-start;
   gap: 20px;
-  padding: 28px 40px 28px 56px;
+  padding: 12px 40px 28px 56px;
 }
 
 .hero-top {
