@@ -391,10 +391,20 @@ body {
 }
 
 .hero-marketed {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-size: 0.85rem;
   line-height: 1.5;
   color: var(--text);
   margin-top: -8px;
+}
+
+.hero-marketed-logo {
+  height: 30px;
+  width: auto;
+  border-radius: 4px;
+  display: block;
 }
 
 .hero-marketed span {
