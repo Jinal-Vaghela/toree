@@ -1964,6 +1964,7 @@ body {
     font-size: 0.75rem;
   }
 }
+
 @media (max-width: 768px) {
   .floating-cta-bar {
     left: 12px;
@@ -1977,6 +1978,7 @@ body {
     gap: 6px;
     padding: 5px;
   }
+
   .fcta-btn {
     flex: 1;
     justify-content: center;
@@ -1984,4 +1986,3 @@ body {
     font-size: 0.72rem;
   }
 }
-
