@@ -1119,8 +1119,8 @@ body {
   z-index: 5;
   background: radial-gradient(circle at 50% 20%, #f5f9ff 0%, #e4effe 100%);
   border-radius: 28px 28px 0 0;
-  margin-top: -28px;
-  box-shadow: 0 -20px 50px rgba(0, 0, 0, 0.22);
+  margin-top: 0;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.08);
 }
 
 .latest-section .section-head {
